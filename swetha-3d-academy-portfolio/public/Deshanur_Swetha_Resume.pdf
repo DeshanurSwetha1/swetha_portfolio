@@ -1,0 +1,94 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 5890 >> stream
+0.988 0.980 0.965 rg
+0.0 0.0 595.0 842.0 re f
+0.894 0.925 0.898 rg
+0.0 718.0 595.0 124.0 re f
+0.553 0.659 0.573 rg
+0.0 716.0 595.0 2.0 re f
+BT /F2 24 Tf 0.176 0.196 0.188 rg 1 0 0 1 48.0 792.0 Tm (DESHANUR SWETHA) Tj ET
+BT /F1 12.5 Tf 0.310 0.360 0.330 rg 1 0 0 1 48.0 768.0 Tm (Java Full Stack Developer) Tj ET
+BT /F1 9.5 Tf 0.280 0.320 0.300 rg 1 0 0 1 48.0 742.0 Tm (swetha.dev@example.com   |   linkedin.com/in/swetha   |   github.com/swetha) Tj ET
+1.000 1.000 1.000 rg
+1.40 w 0.553 0.659 0.573 RG
+495.0 746.0 52.0 52.0 re B
+BT /F2 18 Tf 0.176 0.196 0.188 rg 1 0 0 1 508.0 765.0 Tm (DS) Tj ET
+BT /F2 10 Tf 0.350 0.450 0.370 rg 1 0 0 1 48.0 682.0 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.760 0.810 0.770 rg
+48.0 676.0 499.0 0.8 re f
+BT /F1 10 Tf 0.240 0.270 0.260 rg 1 0 0 1 48.0 658.0 Tm (Computer Science engineering graduate \(Class of 2026\) from ABC Institute of Technology with a strong) Tj ET
+BT /F1 10 Tf 0.240 0.270 0.260 rg 1 0 0 1 48.0 643.0 Tm (foundation in Java, Object-Oriented Programming, SQL databases, and modern front-end development) Tj ET
+BT /F1 10 Tf 0.240 0.270 0.260 rg 1 0 0 1 48.0 628.0 Tm (using HTML, CSS, JavaScript, and React. Focused on writing clean, reliable, and user-friendly) Tj ET
+BT /F1 10 Tf 0.240 0.270 0.260 rg 1 0 0 1 48.0 613.0 Tm (full-stack web applications and eager to contribute to collaborative software engineering teams.) Tj ET
+BT /F2 10 Tf 0.350 0.450 0.370 rg 1 0 0 1 48.0 582.0 Tm (EDUCATION) Tj ET
+0.760 0.810 0.770 rg
+48.0 576.0 499.0 0.8 re f
+BT /F2 11.5 Tf 0.176 0.196 0.188 rg 1 0 0 1 48.0 558.0 Tm (B.E. in Computer Science) Tj ET
+BT /F1 9.5 Tf 0.380 0.420 0.400 rg 1 0 0 1 468.0 558.0 Tm (Graduating 2026) Tj ET
+BT /F1 10 Tf 0.300 0.340 0.320 rg 1 0 0 1 48.0 542.0 Tm (ABC Institute of Technology) Tj ET
+BT /F2 10 Tf 0.350 0.450 0.370 rg 1 0 0 1 48.0 510.0 Tm (TECHNICAL SKILLS) Tj ET
+0.760 0.810 0.770 rg
+48.0 504.0 499.0 0.8 re f
+BT /F2 9.8 Tf 0.200 0.230 0.220 rg 1 0 0 1 48.0 486.0 Tm (Backend & Core:) Tj ET
+BT /F1 9.6 Tf 0.260 0.290 0.280 rg 1 0 0 1 168.0 486.0 Tm (Java, Object-Oriented Programming \(OOP\), Collections, Exception Handling, JDBC) Tj ET
+BT /F2 9.8 Tf 0.200 0.230 0.220 rg 1 0 0 1 48.0 469.0 Tm (Database:) Tj ET
+BT /F1 9.6 Tf 0.260 0.290 0.280 rg 1 0 0 1 168.0 469.0 Tm (SQL, Relational Schema Design, JOINs, Normalization, CRUD Operations) Tj ET
+BT /F2 9.8 Tf 0.200 0.230 0.220 rg 1 0 0 1 48.0 452.0 Tm (Frontend:) Tj ET
+BT /F1 9.6 Tf 0.260 0.290 0.280 rg 1 0 0 1 168.0 452.0 Tm (HTML5, CSS3 \(Flexbox, Grid, Responsive Design\), JavaScript \(ES6+\), React.js) Tj ET
+BT /F2 9.8 Tf 0.200 0.230 0.220 rg 1 0 0 1 48.0 435.0 Tm (Visualization & Tools:) Tj ET
+BT /F1 9.6 Tf 0.260 0.290 0.280 rg 1 0 0 1 168.0 435.0 Tm (Three.js, Git, GitHub, VS Code, REST API Fundamentals) Tj ET
+BT /F2 10 Tf 0.350 0.450 0.370 rg 1 0 0 1 48.0 406.0 Tm (SELECTED PROJECTS) Tj ET
+0.760 0.810 0.770 rg
+48.0 400.0 499.0 0.8 re f
+1.000 1.000 1.000 rg
+0.60 w 0.860 0.850 0.820 RG
+48.0 328.0 499.0 72.0 re B
+BT /F2 11 Tf 0.176 0.196 0.188 rg 1 0 0 1 60.0 384.0 Tm (Employee Management System) Tj ET
+BT /F1 8.6 Tf 0.450 0.500 0.460 rg 1 0 0 1 60.0 369.0 Tm (Java | OOP | SQL | HTML | CSS | JavaScript | React) Tj ET
+BT /F1 9.0 Tf 0.250 0.280 0.270 rg 1 0 0 1 62.0 354.0 Tm (-  Built a full-stack directory to manage employee profiles, departments, and attendance records.) Tj ET
+BT /F1 9.0 Tf 0.250 0.280 0.270 rg 1 0 0 1 62.0 341.5 Tm (-  Designed normalized SQL tables with CRUD operations backed by an object-oriented Java layer.) Tj ET
+BT /F1 9.0 Tf 0.250 0.280 0.270 rg 1 0 0 1 62.0 329.0 Tm (-  Created responsive React interfaces with search, filtering, and clear status reporting.) Tj ET
+1.000 1.000 1.000 rg
+0.60 w 0.860 0.850 0.820 RG
+48.0 242.0 499.0 72.0 re B
+BT /F2 11 Tf 0.176 0.196 0.188 rg 1 0 0 1 60.0 298.0 Tm (Online Student Information System) Tj ET
+BT /F1 8.6 Tf 0.450 0.500 0.460 rg 1 0 0 1 60.0 283.0 Tm (Java | OOP | SQL | HTML | CSS | JavaScript) Tj ET
+BT /F1 9.0 Tf 0.250 0.280 0.270 rg 1 0 0 1 62.0 268.0 Tm (-  Developed an academic portal organizing course enrollments, grades, and attendance summaries.) Tj ET
+BT /F1 9.0 Tf 0.250 0.280 0.270 rg 1 0 0 1 62.0 255.5 Tm (-  Implemented encapsulation and service-layer validation rules using Object-Oriented Java.) Tj ET
+BT /F1 9.0 Tf 0.250 0.280 0.270 rg 1 0 0 1 62.0 243.0 Tm (-  Delivered clean, printable semester views for both students and faculty.) Tj ET
+1.000 1.000 1.000 rg
+0.60 w 0.860 0.850 0.820 RG
+48.0 156.0 499.0 72.0 re B
+BT /F2 11 Tf 0.176 0.196 0.188 rg 1 0 0 1 60.0 212.0 Tm (3D Developer Academy Portfolio Website) Tj ET
+BT /F1 8.6 Tf 0.450 0.500 0.460 rg 1 0 0 1 60.0 197.0 Tm (React | Three.js | JavaScript | CSS | HTML) Tj ET
+BT /F1 9.0 Tf 0.250 0.280 0.270 rg 1 0 0 1 62.0 182.0 Tm (-  Designed a light, minimal 3D training institute portfolio showcasing skills, projects, and profile.) Tj ET
+BT /F1 9.0 Tf 0.250 0.280 0.270 rg 1 0 0 1 62.0 169.5 Tm (-  Implemented smooth camera transitions, clickable doors, WASD navigation, and interactive boards.) Tj ET
+BT /F1 9.0 Tf 0.250 0.280 0.270 rg 1 0 0 1 62.0 157.0 Tm (-  Built responsive frosted-ivory UI overlays with accessible navigation and resume download.) Tj ET
+BT /F2 10 Tf 0.350 0.450 0.370 rg 1 0 0 1 48.0 116.0 Tm (CORE STRENGTHS) Tj ET
+0.760 0.810 0.770 rg
+48.0 110.0 499.0 0.8 re f
+BT /F1 9.6 Tf 0.176 0.196 0.188 rg 1 0 0 1 48.0 92.0 Tm (-  Clean, modular code structure and strong debugging fundamentals) Tj ET
+BT /F1 9.6 Tf 0.176 0.196 0.188 rg 1 0 0 1 48.0 77.0 Tm (-  Calm, detail-oriented UI craft and responsive web development) Tj ET
+BT /F1 9.6 Tf 0.176 0.196 0.188 rg 1 0 0 1 48.0 62.0 Tm (-  Clear communication and eagerness to learn modern full-stack practices) Tj ET
+0.820 0.800 0.760 rg
+48.0 52.0 499.0 0.7 re f
+BT /F1 8.2 Tf 0.480 0.510 0.490 rg 1 0 0 1 48.0 36.0 Tm (Deshanur Swetha  |  Java Full Stack Developer  |  ABC Institute of Technology \(2026\)) Tj ET
+endstream endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+6338
+%%EOF
