@@ -4,19 +4,19 @@ export const PROFILE = {
   title: 'Swetha | Java Full Stack Developer',
   role: 'Java Full Stack Developer',
   education: 'B.E. Computer Science',
-  college: 'ABC Institute of Technology',
+  college: ' RYM College Of Engineering',
   graduationYear: '2026',
   welcomeMessage:
-    'Welcome to my interactive 3D Developer Academy. Step inside to walk through the rooms, explore my technical foundations, inspect full-stack projects, and connect.',
+    'Welcome, Step inside to walk through the rooms, explore my technical foundations, inspect full-stack projects, and connect.',
   bio:
-    'I am a Computer Science engineering graduate (2026) from ABC Institute of Technology passionate about crafting calm, dependable, and well-structured web applications. With a strong core in Java, object-oriented design, SQL databases, and modern front-end development using React, I enjoy turning complex problems into clear, user-friendly software.',
+    'I am a Computer Science engineering graduate (2026) from  RYM College Of Engineering passionate about crafting calm, dependable, and well-structured web applications. With a strong core in Java, object-oriented design, SQL databases, and modern front-end development using React, I enjoy turning complex problems into clear, user-friendly software.',
   highlights: [
     'Clean object-oriented Java architecture',
     'Relational database design & SQL querying',
     'Responsive, accessible front-end UI with React',
     'Eager to contribute to full-stack engineering teams',
   ],
-  email: 'swetha.dev@example.com',
+  email: 'dswetha.@gmail.com',
   linkedinLabel: 'linkedin.com/in/swetha',
   linkedinUrl: 'https://linkedin.com/in/swetha',
   githubLabel: 'github.com/swetha',
@@ -46,7 +46,7 @@ export const ROOMS = [
     accent: '#b9a672',
     accentSoft: '#f2e8c9',
     description:
-      'Sunlit central hall with doors connecting all four rooms. Click a door or use WASD / Arrow keys to explore.',
+      'Click a door or use WASD / Arrow keys to explore.',
     camera: { pos: [0, 2.85, 7.6], target: [0, 2.0, -3.5] },
     bounds: { minX: -8.6, maxX: 8.6, minZ: -8.4, maxZ: 8.6 },
     waypoint: [0, 2.6, 13.0],
