@@ -18,7 +18,7 @@ export const PROFILE = {
   ],
   email: 'dswetha.@gmail.com',
   linkedinLabel: 'linkedin.com/in/swetha',
-  linkedinUrl: 'https://linkedin.com/in/swetha',
+  linkedinUrl: 'https://www.linkedin.com/in/deshanur-swetha-2075b8353/',
   resumePath: './Deshanur_Swetha_Resume.pdf',
   resumeFilename: 'Deshanur_Swetha_Resume.pdf',
 };
